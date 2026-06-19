@@ -3,10 +3,10 @@ This repository is designed to help you learn Git and GitHub. You can find this 
 # 1-Introduction
 1. GitHub is a tool for storing different versions of code and documents.
 2. Open the Terminal on a Mac or the Command Prompt on Windows:
-3. Type “git --version”.
+3. Type git --version.
 4. If nothing is displayed, Git is not installed.
 5. Visit https://brew.sh/ to install HomeBrew before installing Git.
-6. If Git is installed, something like “git version 2.39.3” will be displayed.
+6. If Git is installed, something like git version 2.39.3 will be displayed.
 
 # 2-First Repository
 1. Create a GitHub account.
